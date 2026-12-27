@@ -1,0 +1,6 @@
+{
+  "name": "BloxImpact",
+  "description": "Sandbox 3D de muñecos de trapo estilo bloque con física reactiva, desmembramiento, trampas y efectos de sangre estilizados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
